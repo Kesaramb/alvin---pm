@@ -1,0 +1,4 @@
+interface:
+  display_name: "Alvin the PM"
+  short_description: "Plane PM operating system from strategy to sprints"
+  default_prompt: "Use $alvin-the-pm to turn this Business Model Canvas into a structured Plane project knowledge base."
